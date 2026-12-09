@@ -55,8 +55,8 @@ toc: true
 ### 2022
 * **제2회 모의해킹 경진대회 우리콘** — 최우수상 *(Team VulnOut)*
 
-### 2023
-* **2023 HSpace 파트너 리그** — Finalist *(Team Whois)*
+### 2024
+* **2024 HSpace 파트너 리그** — Finalist *(Team Whois)*
 
 ### 2025
 * **2025 헥테온 세종** — Finalist *(Team Whois)*
